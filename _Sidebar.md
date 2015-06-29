@@ -1,4 +1,4 @@
-1. Welcome
-    * Start
-    * Tutorials
-2. Concepts
++Welcome
+* Start
+* Tutorials
++Concepts
