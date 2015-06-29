@@ -5,7 +5,9 @@ Access Point is the core idea of knot.js. It is something you want to bind with.
 Access Point is extended by [Access Point Provider](https://github.com/woodheadz/knot/wiki/Concepts#access-point-provider)
 
 #### Knot
-Knot always tie up two Access Point
+Knot always ties up two Access Points. It is defined in this way:
+`value: name`
+
 
 #### Access Point Provider
 
