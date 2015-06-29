@@ -6,7 +6,7 @@ Access Point is extended by [Access Point Provider](https://github.com/woodheadz
 
 #### Knot
 Knot always ties up two Access Points (The Left Access Point and the Right Access Point). It is defined in this way:  
-    `value: name  //value is the Left Access Point, name is the Right Access Point `
+    `value: name` ("value" is the Left Access Point, "name" is the Right Access Point)
 
 
 
