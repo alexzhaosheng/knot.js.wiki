@@ -16,3 +16,9 @@ Access Point Provider provide the ability of set value/get value as well as obse
 Knot Builder take the responsibility of organizing knot configuration, managing the data context and tie/untie a knot by calling KnotManager. 
 Now there's only one Knot Builder named "HTMLKnotBuilder" which provide support to CBS and on-element binding options support and maintain data context based on the DOM structure
 
+#### Target Modifier
+Target modifier change the target from the default object in current data context to something else.
+Here are the target modifiers available:  
+    -`*LEFT` set target to the current data context to the default data context on the left side
+    -`*RIGHT` set target to the current data context to the default data context on the left side
+    -`*NULL` set target to the current data context to null
