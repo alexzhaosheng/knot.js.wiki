@@ -6,4 +6,4 @@ There are four **FIXED** target modifiers available:
 * \*RIGHT - set target to the current data context to the default data context on the left side 
 * *NULL - set target to the current data context to null
 
-Target modifie also can be CSS selector started with "#" and enclosed with "(" and ")". If it is just an ID selector such as "#(#nameInput)", it can be shorten to "#nameInput"
+Target modifie also can be CSS selector started with "#" and enclosed with "(" and ")". If it is just an ID selector like "#(#nameInput)", it can be shorten to "#nameInput"
