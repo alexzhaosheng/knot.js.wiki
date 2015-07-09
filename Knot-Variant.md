@@ -6,4 +6,5 @@ Here is the list for the Knot Variants:
 ### $hash : the hash status of current window. 
 * Use $hash.originalHash to get/set the original hash string.
 * Use $hash.[hash variant name]to get/set the hash variant. To access hash variants, you need to tell knot.js how to parse them by calling "Knot.setHashFormat([variants name array], splitter);    
-" ex: Knot.setHashFormat(["category", "bookId"], "/") tells knot.js that hash status string is composed by "category" and "bookId", and splitted by "/". With this setting and hash status string of "bestseller/123",  "$hash.category" returns "bestseller" and "$hash.bookId" returns "123". Note you can also set these two hash variant, and window's hash status will change accordingly
+" ex: Knot.setHashFormat(["category", "bookId"], "/") tells knot.js that hash status string is composed by "category" and "bookId", and splitted by "/".     
+With this setting and hash status string of "bestseller/123",  "$hash.category" returns "bestseller" and "$hash.bookId" returns "123". Note you can also set these two hash variant, and window's hash status will change accordingly
