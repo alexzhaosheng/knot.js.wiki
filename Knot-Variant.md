@@ -1,7 +1,7 @@
 Knot Variant intends to provide a convenient way to enable use binding to system level status such as hash status, loading status etc...    
 It can be accessed from CBS by "$" + "[Knot Variant name]" or from Javascript by calling "Knot.setKnotVariant(variantName, value)" and "Knot.setKnotVariant(variantName)"    
 
-Here are the available Knot Variant List:
+Here is the list for the Knot Variants:
 
 ### $hash : the hash status of current window. 
 * Use $hash.originalHash to get/set the original hash string.
