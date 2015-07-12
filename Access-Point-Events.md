@@ -1,6 +1,6 @@
 These events works for All of the Access Points:    
 * @set: Raised when the value of the Access Point is set. It passes the Access Description and the new value as argument to event handler, and use the current target as the "this" point for the event handler.
-* @change: Raised when the value of the Access Point is change. It passes the Access Description and the new value as argument to event handler, and use the current target as the "this" point for the event handler.
+* @change: Raised when the value of the Access Point is changed (by it-self). It passes the Access Description and the new value as argument to event handler, and use the current target as the "this" point for the event handler.
 
 These events works for "foreach" and "content":    
 
