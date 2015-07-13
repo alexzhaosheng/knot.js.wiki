@@ -7,7 +7,7 @@ At current stage, when you bind to a HTML element, you can use these Access Poin
 
 1. Any properties that comes with DOM element such as "value", "selectedIndex", "disabled", "style.backgroundColor"... Please note when you use the original properties on DOM element, you need to deal with **browser compatibility** by your-self. You'll find if you bind to the "innerText" of a "span", it wouldn't work in FireFox.    
 
-2. Knot.js comes with some special Access Points that provide cross browser ability as way as a convenient way to deal with the most common problems. Here's what we have now (it's increasing):
+2. Knot.js comes with some special Access Points that provide cross browser ability as well as the convenient ways to deal with the most common problems. Here's what we have now (it's increasing):
 
 * **text**: The text content of a HTML element.  it applies to "text" for "option" of "select" and "textContent" for the other elements.    
 
