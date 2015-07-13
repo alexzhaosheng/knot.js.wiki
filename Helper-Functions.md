@@ -36,6 +36,8 @@
 
 * `Knot.Advanced.registerNamedGlobalSymbol(name, value)`: register a global symbol with name, the registered symbol can be accessed with __knot_global.[symbol name]
 
-* `Knot.Advanced.registerAPProvider(provider)`
-* `Knot.Advanced.registerLogger(logger)`
-* `Knot.Advanced.registerDebugger(debugger)`
+* `Knot.Advanced.registerAPProvider(provider)`: register a Access Point Provider to system to add new Access Points support
+
+* `Knot.Advanced.registerLogger(logger)`: register a logger
+
+* `Knot.Advanced.registerDebugger(debugger)` register a debugger 
