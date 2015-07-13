@@ -2,6 +2,8 @@
 
 * `Knot.clear(node)`: clear the bindings for the node and it's descendants. If node is not passed in, it clear all of the bindings on the page.
 
+* `Knot.getErrorStatusInformation(rootNode)`: get the error status information of the elements in rootNode. if no rootNode is specified, it returns all of the error status in current page.
+
 * `Knot.getDataContext(htmlElement)`: get the current data context from the HTML element. 
 
 * `Knot.monitorObject(object, path, callback)`: monitor the object change.
