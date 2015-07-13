@@ -22,3 +22,20 @@
 
 
 ##Advanced Helpers
+* `Knot.Advanced.createFromTemplate(templateId, data, owner)`: create the element from template. Note you need to bind your data to the created element by calling `Knot.Advanced.setDataContext`
+
+* `Knot.Advanced.setDataContext(node, data)`: bind the data to node.
+
+* `Knot.Advanced.registerComponent(name, factoryMethod)`: register a component, and pass the factory method to knot.js
+
+* `Knot.Advanced.getComponentObject(node)`: get the object of the component on the node
+
+* `Knot.Advanced.loadPrivatePackage(url)`: load the private CBS package
+
+* `Knot.Advanced.getValueOnPath(data, path)`: get value on the path of the data
+
+* `Knot.Advanced.registerNamedGlobalSymbol(name, value)`: register a global symbol with name, the registered symbol can be accessed with __knot_global.[symbol name]
+
+* `Knot.Advanced.registerAPProvider(provider)`
+* `Knot.Advanced.registerLogger(logger)`
+* `Knot.Advanced.registerDebugger(debugger)`
