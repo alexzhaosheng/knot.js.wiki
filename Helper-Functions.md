@@ -12,6 +12,6 @@
 
 * `Knot.clearPropertiesChangeRecords(object)` clear the change records for properties.
 
-* 'Knot.getKnotVariant(name)': get a knot variant. for more information, please refer this link: https://github.com/alexzhaosheng/knot.js/wiki/Knot-Variant
+* 'Knot.getKnotVariant(name)`: get a knot variant. for more information, please refer this link: https://github.com/alexzhaosheng/knot.js/wiki/Knot-Variant
 
 * `Knot.setKnotVariant(name, value)`: set a knot variant. for more information, please refer this link: https://github.com/alexzhaosheng/knot.js/wiki/Knot-Variant
