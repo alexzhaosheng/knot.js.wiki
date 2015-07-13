@@ -6,6 +6,7 @@ Access Point is the description of where you want to bind to the target, it depe
 At current stage, when you bind to a HTML element, you can use these Access Points:    
 
 1. Any properties that comes with DOM element such as "value", "selectedIndex", "disabled", "style.backgroundColor"... Please note when you use the original properties on DOM element, you need to deal with **browser compatibility** by your-self. You'll find if you bind to the "innerText" of a "span", it wouldn't work in FireFox.    
+Please note that not all of the HTML Access Pointers are observable. Here is the list for the observable Access Points on HTML element: https://github.com/alexzhaosheng/knot.js/wiki/Observable-HTML-Access-Points
 
 2. Knot.js comes with some special Access Points that provide cross browser ability as well as the convenient ways to deal with the most common problems. Here's what we have now (it's increasing):
 
