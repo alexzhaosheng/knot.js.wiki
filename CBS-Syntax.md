@@ -14,7 +14,7 @@ Syntax
 
 * **Template**: `#userList{ foreach[template: userTemplate] : users;}`  fill "#userList" with "user", the child elements is created from "userTemplate"
 
-* **Bind to error status**: `#errorMessage{text: !#nameInput.value> {return value?value.message: "";}}` bind the "#errorMessage"'s text to the error status of "#nameInput.value
+* **Binding to error status**: `#errorMessage{text: !#nameInput.value> {return value?value.message: "";}}` bind the "#errorMessage"'s text to the error status of "#nameInput.value
 
 * **Embedded CBS blocks**:    
 <pre><code>#profileEditor{    
