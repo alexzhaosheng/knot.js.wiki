@@ -16,10 +16,11 @@ Syntax
 
 * **Bind to error status**: `#errorMessage{text: !#nameInput.value> {return value?value.message: "";}}` bind the "#errorMessage"'s text to the error status of "#nameInput.value
 
-* Embedded CBS blocks:    
+* **Embedded CBS blocks**:    
 <pre><code>#profileEditor{    
     dataContext: currentUser;
 
     -> .nameInput{ value: name};    
     -> .generSelect{ value: gender};
 </code></pre>
+this set the binding option for `#profileEditor`, `#profileEditor .nameInput` and `#profileEditor .nameInput`
