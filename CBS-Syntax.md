@@ -35,8 +35,7 @@ this will bind the "#errorMessage"'s text to the error status of "#nameInput.val
 * **Embedded CBS blocks**    
 <pre><code>#profileEditor{    
     dataContext: currentUser;
-
     -> .nameInput{ value: name};    
     -> .generSelect{ value: gender};
-</code></pre>
+}</code></pre>
 this will set the binding option for `#profileEditor`, `#profileEditor .nameInput` and `#profileEditor .nameInput`
