@@ -2,7 +2,7 @@ Welcome to knot.js Wiki!
 Here is a simple example of in-line CBS. For more information, please check examples and items in Wiki.
 
 
-           `  <script type="text/cbs" class="exampleCBS">
+           <script type="text/cbs" class="exampleCBS">
             .knot_example {
                 /*
                     Set the default dataContext of all elements in example to "/greetingModel",
@@ -44,5 +44,3 @@ Here is a simple example of in-line CBS. For more information, please check exam
                 Hello <b class="helloString"></b>
             </p>
         </div>
-
-`   
