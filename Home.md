@@ -11,9 +11,9 @@ A typical CBS often has these parts:
 
 Here is an example:
 
-`#userNameInput{value:user_name}`
+`.nameInput{value : name}`
 
-The above bind the user_name property of current data context object to the value property of the input with id "userNameInput".
+The above bind the name property of current data context object to the value property of the input with CSS class "nameInput".
 
 * To enable CBS in your page, you just need to add the line below to reference knot.js package:
 
