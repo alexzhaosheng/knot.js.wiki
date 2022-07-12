@@ -52,3 +52,4 @@ Here's example:
 }
 ```
 
+For more information, please check the examples and WIKI
