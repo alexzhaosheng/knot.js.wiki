@@ -18,8 +18,12 @@ The above bind the user_name property of current data context object to the valu
 * To enable CBS in your page, you just need to add the line below to reference knot.js package:
 
    ` <script src="[PATH_TO_KNOTJS]/knot.min.js"></script>`
-
+* CBS can be put into a stand-along file, and loaded into system by "script" tag with content type "text/cbs"
 * Selector works in exactly the same way as CSS Selector. It can be any of the [CSS selectors](http://www.w3schools.com/cssref/css_selectors.asp) or an Object Selector. For more information about the Selector, please follow this link:[Selector(Wiki@GitHub)](https://github.com/alexzhaosheng/knot.js/wiki/Selector)
+* Similar to CSS, binding option apply to all HTML elements that selected by Selector. For example, the CBS below will bind the text content of all of the elements with class "title" to the "title" property of their own Data Context objects.
+
+  `.title{ text: title }`
+
 * Each section ends with ";"
 * Access Point is the description of where you want to bind to the target, it depends on the target.
   1. Left Access Point is on the object selected by "Selector" (in most case, it's a HTML element). It can be any properties on the HTML element, or it can be a path like "style.backgroundColor".
@@ -36,7 +40,8 @@ Just use ":" if you don't know which type you should use.
 * You can embed a CBS declaration into another by adding "->" before the selector. This makes your CBS looks more structured and easier for reading. 
 Here's example:
 
-`/*this is the 'traditional' way*/
+```
+/*this is the 'traditional' way*/
 .example input{value:name;}
 .example .message{text: name;}
 
@@ -44,4 +49,6 @@ Here's example:
 .example{
     -> input{value:name;};
     -> .message{text: name;};
-}`
+}
+```
+
